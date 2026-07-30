@@ -47,9 +47,8 @@ export const Home = () => {
               {/* <h2>& Software Developer</h2> */}
 
               <p className="mx-auto mb-10 max-w-xl text-lg leading-relaxed text-slate-300 md:mx-0">
-                Hi, I'm <span className="font-semibold text-white">Emmanuel Baah</span>.
-                I bridge the gap between complex engineering and intuitive design to create
-                impactful digital experiences.
+                Hi, my name is <span className="font-semibold text-white">Emmanuel Baah</span>.
+                I am an early career Creative technologist and software developer; my focus is to solve problems creatively.
               </p>
 
               <div className="flex flex-col items-center gap-5 sm:flex-row md:items-start">
