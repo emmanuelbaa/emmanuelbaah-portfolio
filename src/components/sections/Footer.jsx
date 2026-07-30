@@ -70,7 +70,6 @@ export const Footer = () => {
               Available for projects
             </div>
             <p className="flex items-center gap-1.5 text-[11px] font-semibold text-slate-400">
-              Built with <Heart size={10} className="text-pink-500 fill-pink-500" /> & React
             </p>
           </div>
 
