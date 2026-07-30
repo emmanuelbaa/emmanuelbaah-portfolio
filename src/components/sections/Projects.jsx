@@ -3,28 +3,28 @@ import { ArrowUpRight, Monitor, Gamepad2, Layers, Cpu } from "lucide-react";
 
 const projects = [
   {
-    title: "React Ecosystem",
+    title: "React Projects",
     icon: <Monitor className="text-cyan-400" size={28} />,
     description:
-      "Architecture of high-performance web applications. Leveraged hooks and Context API to create seamless, accessible user interfaces with a focus on atomic design.",
-    stack: ["React", "Tailwind CSS", "JavaScript", "Vite"],
+      "A compilation of React projects",
+    stack: ["React", "Tailwind CSS", "JavaScript"],
     link: "https://emmanuelbaa.github.io/project-public-holidays/",
     accent: "from-cyan-400 to-blue-500",
   },
   {
-    title: "Interactive Unity Worlds",
+    title: "Unity Projects",
     icon: <Gamepad2 className="text-indigo-400" size={28} />,
     description:
-      "Development of immersive 2D/3D environments. Specialized in C# scripting for complex physics, state-driven animations, and optimized game loops.",
-    stack: ["Unity", "C#", "Game Design", "Physics"],
+      "A list of Unity Game Engine projects hosted on Unity Play. ",
+    stack: ["Unity", "C#", "Game Development"],
     link: "https://play.unity.com/en/user/d9202a55-0064-4e7f-a558-d539419d462b",
     accent: "from-indigo-500 to-blue-500",
   },
   {
-    title: "Digital Craft & 3D Design",
+    title: "3D Works",
     icon: <Layers className="text-teal-400" size={28} />,
     description:
-      "Crafting high-fidelity 3D assets. From hard-surface modeling in Maya to PBR texturing in Substance, bridging the gap between art and real-time engines.",
+      "Consisting of academic and personal Projects I did to enhance my skills in 3D Art.",
     stack: ["Blender", "Maya", "Substance", "ZBrush"],
     link: "https://sites.google.com/view/emmanuelbaah1/works",
     accent: "from-cyan-500 to-teal-500",
