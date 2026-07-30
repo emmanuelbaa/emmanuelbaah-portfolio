@@ -56,8 +56,7 @@ export const Project = () => {
               Selected <span className="bg-gradient-to-r from-cyan-400 to-blue-500 bg-clip-text text-transparent">Works.</span>
             </h2>
             <p className="mt-8 max-w-2xl text-lg leading-relaxed text-slate-400">
-              Exploring the intersection of code, interactivity, and visual design through 
-              rigorous engineering and creative experimentation.
+              This section consists of my personal and academic projects I did to improve my programming skills.
             </p>
           </div>
 
