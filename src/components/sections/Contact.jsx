@@ -66,7 +66,7 @@ export const Contact = () => {
 
               <div className="space-y-6">
                 {[
-                  { icon: <Mail className="text-cyan-500" />, label: "Email", value: "your-email@example.com" },
+                  { icon: <Mail className="text-cyan-500" />, label: "Email", value: "ibaah2745@gmail.com" },
                   { icon: <MapPin className="text-indigo-500" />, label: "Location", value: "Blacksburg, VA" },
                   { icon: <Globe className="text-emerald-500" />, label: "Availability", value: "Open for worldwide remote work" },
                 ].map((item, i) => (
