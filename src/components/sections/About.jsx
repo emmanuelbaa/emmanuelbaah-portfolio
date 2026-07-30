@@ -130,7 +130,7 @@ export const About = () => {
                   <h4 className="text-xl font-bold text-white">Software Engineer Intern</h4>
                   <p className="text-sm font-semibold text-indigo-400">Open Learning Exchange • 2025 — 2026</p>
                   <p className="mt-3 text-slate-300 leading-relaxed">
-                    Spearheaded UI features for the Planet web app, improving certification workflows.
+                    Worked on improving UI elements of Planet Web App and implemented a certification feature.
                   </p>
                 </div>
 
@@ -139,7 +139,7 @@ export const About = () => {
                   <h4 className="text-xl font-bold text-white">Frontend Engineer Intern</h4>
                   <p className="text-sm font-semibold text-slate-400">ABE Scot Enterprises • 2025</p>
                   <p className="mt-3 text-slate-300 leading-relaxed">
-                    Developed React Native components for ride-hailing applications.
+                    Developed React Native components for a ride-hailing application.
                   </p>
                 </div>
               </div>
