@@ -6,7 +6,7 @@ const projects = [
     title: "React Projects",
     icon: <Monitor className="text-cyan-400" size={28} />,
     description:
-      "A compilation of React projects, Pleas make sure to scroll down on the page to see more front end works.",
+      "A compilation of React projects. Please make sure to scroll down on the page to see more front-end works.",
     stack: ["React", "Tailwind CSS", "JavaScript"],
     link: "https://emmanuelbaa.github.io/project-public-holidays/",
     accent: "from-cyan-400 to-blue-500",
